@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ELECTROFEST CREATOR</title> 
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <aside class="sidebar">
+      <h2>Herramientas</h2>
+
+      <div class="tool-group">
+        <h3>Tamaño canvas</h3>
+        <label>Ancho:</label>
+        <input type="range" id="canvasWidth" min="100" max="1000" value="800">
+        <label>Alto:</label>
+        <input type="range" id="canvasHeigth" min="100" max="1000" value="600">
+      </div>
+
+      <div class="tool-group">
+        <h3>Formas</h3>
+        <button class="shape-btn" data-shape="rect">Rectángulo</button>
+        <button class="shape-btn" data-shape="circle">Círculo</button>
+        <button class="shape-btn" data-shape="triangle">Triángulo</button>
+      </div>
+
+      <div class="tool-group">
+        <h3>Estilo de forma</h3>
+        <input type="color" id="colorPicker" value="#2196f3">
+        <label style="margin-top:10px; display:block">Tamaño:</label>
+        <input type="range" id="sizeSlider" min="10" max="200" value="50">
+      </div>
+
+      <div class="tool-group">
+        <h3>Texto</h3>
+        <input type="text" id="textInput" placeholder="Escribe tu texto aquí">
+        <button id="addTextBtn">Añadir texto</button>
+
+        <label>Tamaño Texto:</label>
+        <input type="range" id="textSizeSlider" min="10" max="100" value="24">
+
+        <label>Color Texto:</label>
+        <input type="color" id="textColorPicker" value="#ffffff">
+      </div>
+      
+      <div class="tool-group">
+        <button id="exportBtn">Exportar PNG</button>
+        <button id="exportBtnJPG">Exportar JPG</button>
+      </div>
+
+    </aside>
+
+    <main class="canvas-container">
+      <canvas id="canvas" width="800" height="600"></canvas>
+    </main>
+  </div>
+
+  <div style="font-family: 'AdobeClean'; position: absolute; left: -9999px; visibility: hidden;">fuente lista</div>
+
+  <script src="sketch.js"></script>
+</body>
+</html>
